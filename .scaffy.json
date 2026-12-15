@@ -1,0 +1,12 @@
+{
+  "name": "shockflow",
+  "package_name": "shockflow",
+  "scaffy_version": "0.4.1",
+  "layout": "layered",
+  "with_db": true,
+  "with_alembic": true,
+  "with_tests": true,
+  "with_docker": true,
+  "with_ci": false,
+  "with_repositories": false
+}
