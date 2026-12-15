@@ -59,3 +59,7 @@ pytest
 ```bash
 docker compose up --build
 ```
+<<<<<<< HEAD
+=======
+# StockFlow
+>>>>>>> 3ef1cc726a4b44206972a88357c8947218a0db53
